@@ -75,4 +75,4 @@ Virtual pins setup:
 ---
 
 ## 📸 Real Setup
-![Real System Setup](images/circuitreel.jpg)
+![Real System Setup](images/circuitreel.png)
